@@ -12,3 +12,4 @@ Route::get('/', function () {
 Route::resource('chamados', ChamadoController::class);
 Route::resource('categorias', CategoriaController::class);
 Route::resource('tecnicos', TecnicoController::class);
+
