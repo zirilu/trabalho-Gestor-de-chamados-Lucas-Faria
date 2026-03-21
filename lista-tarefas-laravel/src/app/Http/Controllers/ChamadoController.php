@@ -26,7 +26,7 @@ class ChamadoController extends Controller
 
         $chamados = $query->orderByRaw("FIELD(prioridade, 'alta', 'media', 'baixa')")
             ->latest('data_abertura')
-            ->get();
+            ->paginate(10);
         return view('chamados.index', compact('chamados'));
     }
 
